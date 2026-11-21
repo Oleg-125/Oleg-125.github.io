@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OIVapps — Mobile Game Development Studio</title>
+  <meta name="description" content="Official website of OIVapps, independent mobile game studio creating engaging, visual casual trivia games including QuizSky.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="/" class="brand-logo" aria-label="OIVapps Home">
+        <span class="brand-badge">O</span>
+        <span>OIVapps</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#games" class="nav-link">Games</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="quizsky/privacy/" class="nav-link">Privacy Policy</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-tag">Independent Mobile Studio</div>
+      <h1 class="hero-title">Crafting Engaging &amp; Visual Mobile Experiences</h1>
+      <p class="hero-subtitle">
+        OIVapps develops focused, player-centric mobile games combining visual richness, thoughtful game loops, and robust offline-first architecture.
+      </p>
+      <div class="hero-actions">
+        <a href="#games" class="btn btn-primary">Discover Our Games</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- Featured Games Section -->
+    <section id="games">
+      <div class="section-header">
+        <h2 class="section-title">Featured Mobile Applications</h2>
+        <p class="section-desc">Explore our current titles and upcoming releases.</p>
+      </div>
+
+      <!-- QuizSky Showcase Card -->
+      <article class="featured-game-card">
+        <div class="game-card-header">
+          <div class="game-title-group">
+            <div class="game-app-icon" aria-hidden="true">🎯</div>
+            <div>
+              <h3 class="game-name">QuizSky</h3>
+              <p class="game-tagline">The Visual Trivia &amp; Knowledge Adventure</p>
+            </div>
+          </div>
+          <div>
+            <span class="status-badge in-development">In Active Development &bull; Internal Testing</span>
+          </div>
+        </div>
+
+        <div class="game-meta-list">
+          <div class="game-meta-item">
+            <span class="game-meta-label">Application ID:</span>
+            <span class="game-meta-value">com.oivapps.quizsky</span>
+          </div>
+          <div class="game-meta-item">
+            <span class="game-meta-label">Platform:</span>
+            <span class="game-meta-value">Android (Flutter)</span>
+          </div>
+          <div class="game-meta-item">
+            <span class="game-meta-label">Languages:</span>
+            <span class="game-meta-value">Bulgarian (BG) &bull; Macedonian (MK) &bull; English (EN)</span>
+          </div>
+          <div class="game-meta-item">
+            <span class="game-meta-label">Markets:</span>
+            <span class="game-meta-value">Europe (EEA &amp; UK) &amp; United States</span>
+          </div>
+        </div>
+
+        <p class="game-description">
+          <strong>QuizSky</strong> is a fast-paced, image-centric trivia quiz game built with Flutter. Designed with a strict "Every Question Has an Image" philosophy, QuizSky immerses players in a captivating visual knowledge journey across 8 comprehensive categories: Geography, History, Science, Cinema, Sports, Music, Literature, and General Knowledge.
+        </p>
+
+        <div class="game-features-grid">
+          <div class="feature-pill">
+            <div class="feature-pill-title">Visual Trivia</div>
+            <div class="feature-pill-desc">Every question features a custom illustration or photograph with progressive radial artwork reveals.</div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill-title">Offline-First</div>
+            <div class="feature-pill-desc">Robust single-player mode with transactional SQLite persistence for progression and economy.</div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill-title">Deep Gameplay</div>
+            <div class="feature-pill-desc">Continuous 30-question level runs, combo streaks, strategic jokers, and timed bonus challenges.</div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill-title">Multilingual</div>
+            <div class="feature-pill-desc">Fully localized questions, answer sets, and user interface in Bulgarian, Macedonian, and English.</div>
+          </div>
+        </div>
+
+        <div class="game-actions">
+          <a href="quizsky/privacy/" class="btn btn-primary">QuizSky Privacy Policy</a>
+          <span style="font-size: 0.875rem; color: var(--text-muted);">
+            <em>Notice: QuizSky is currently in internal QA and preparation for Google Play closed testing. Public store availability will be announced upon launch.</em>
+          </span>
+        </div>
+      </article>
+    </section>
+
+    <!-- About Developer Section -->
+    <section id="about">
+      <div class="section-header">
+        <h2 class="section-title">About OIVapps</h2>
+        <p class="section-desc">Independent development with an uncompromising focus on quality.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Player-Friendly Design</h3>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">
+            We believe mobile games should respect players' time and device resources. Our games feature optional, non-intrusive monetization and fully playable offline single-player experiences.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Engineering Rigor</h3>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">
+            Built with modern cross-platform Flutter standards, deterministic transactional state, comprehensive test coverage, and strict local-first data architecture.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Transparent Privacy</h3>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">
+            Zero hidden tracking, no unnecessary account friction, and strict adherence to European GDPR, UK privacy legislation, and US state privacy frameworks.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support and Contact Section -->
+    <section id="contact">
+      <div class="contact-card">
+        <h2 style="font-size: 1.6rem; color: var(--text-primary); margin-bottom: 0.5rem;">Support &amp; Developer Inquiries</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+          Whether you are an internal tester, player, or business partner, our support team is available to assist with inquiries, feedback, and privacy questions.
+        </p>
+        <div class="contact-email-box">
+          <span>✉</span>
+          <a href="mailto:oivtrlpm@gmail.com" style="color: inherit; text-decoration: none;">oivtrlpm@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span style="font-weight: 700; color: var(--text-primary); font-size: 1rem;">OIVapps</span>
+        <span>Independent Mobile Application Developer &bull; All rights reserved.</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="quizsky/privacy/">QuizSky Privacy Policy</a></li>
+        <li><a href="/app-ads.txt">app-ads.txt</a></li>
+        <li><a href="mailto:oivtrlpm@gmail.com">Contact Support</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

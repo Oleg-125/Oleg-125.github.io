@@ -1,0 +1,12 @@
+# ==============================================================================
+# OIVapps Authorized Digital Sellers (app-ads.txt)
+# Developer: OIVapps
+# Website: https://oleg-125.github.io/
+# Support Contact: oivtrlpm@gmail.com
+# ==============================================================================
+# This file is compliant with the IAB Tech Lab Authorized Digital Sellers for
+# Mobile Apps (app-ads.txt) specification.
+#
+# Production Google AdMob publisher account entries will be added here upon
+# completion of the AdMob console production setup in Phase 6B.
+# ==============================================================================

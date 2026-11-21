@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizSky Privacy Policy — OIVapps</title>
+  <meta name="description" content="Privacy Policy for QuizSky mobile application (com.oivapps.quizsky), developed by OIVapps. Transparent details on local storage, Google services, and user rights.">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="/" class="brand-logo" aria-label="OIVapps Home">
+        <span class="brand-badge">O</span>
+        <span>OIVapps</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/#games" class="nav-link">Games</a></li>
+          <li><a href="index.html" class="nav-link active">Privacy Policy</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main>
+    <div class="policy-container">
+
+      <!-- Breadcrumbs -->
+      <nav class="policy-breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/#games">Games</a> &rsaquo;
+        <a href="/#games">QuizSky</a> &rsaquo;
+        <span style="color: var(--text-secondary);">Privacy Policy</span>
+      </nav>
+
+      <!-- Document Header -->
+      <header class="policy-header">
+        <h1 class="policy-title">QuizSky &mdash; Privacy Policy</h1>
+        <div class="policy-meta">
+          <div class="policy-meta-item"><strong>Developer:</strong> OIVapps</div>
+          <div class="policy-meta-item"><strong>Application:</strong> QuizSky</div>
+          <div class="policy-meta-item"><strong>Package ID:</strong> <code>com.oivapps.quizsky</code></div>
+          <div class="policy-meta-item"><strong>Effective Date:</strong> November 21, 2026</div>
+          <div class="policy-meta-item"><strong>Last Updated:</strong> November 21, 2026</div>
+          <div class="policy-meta-item"><strong>Contact:</strong> <a href="mailto:oivtrlpm@gmail.com">oivtrlpm@gmail.com</a></div>
+        </div>
+      </header>
+
+      <!-- Architecture and Development Status Notice -->
+      <div class="alert-banner info">
+        <div class="alert-banner-icon">&#9432;</div>
+        <div>
+          <strong>Current Development Status &bull; Phase 6A vs. Phase 6B Architecture:</strong><br>
+          QuizSky is currently an <em>offline-first single-player application</em> (Phase 6A). In its current implementation, all game progression, economy data, and settings are stored strictly in local device storage (SQLite and SharedPreferences). No user tracking, cloud databases, or custom remote servers are used.
+          <br><br>
+          Sections 4, 5, and 6 below describe the planned production integration for <strong>Phase 6B</strong> (Google Mobile Ads / AdMob, Google Play Billing, and Google User Messaging Platform consent). These sections establish our privacy commitments for production release and are explicitly flagged for re-verification upon Phase 6B deployment.
+        </div>
+      </div>
+
+      <!-- Release Blocker / Prerequisite Verification Callout -->
+      <div class="alert-banner warning">
+        <div class="alert-banner-icon">&#9888;</div>
+        <div>
+          <strong>Verification Prerequisite &bull; Google Play Console &amp; AdMob Configuration:</strong><br>
+          Prior to public distribution and Google Play closed testing release, the project owner must verify that the <strong>Target Audience and Content Rating declaration</strong> in Google Play Console matches the exact COPPA / Child-Directed Treatment settings configured in Google AdMob and the children's privacy statements in Section 8 of this document.
+        </div>
+      </div>
+
+      <!-- Table of Contents -->
+      <nav class="policy-toc" aria-label="Table of Contents">
+        <div class="policy-toc-title">Contents</div>
+        <ol class="policy-toc-list">
+          <li class="policy-toc-item"><a href="#section-1">1. Developer Identification &amp; Overview</a></li>
+          <li class="policy-toc-item"><a href="#section-2">2. Scope &amp; Target Audience</a></li>
+          <li class="policy-toc-item"><a href="#section-3">3. Locally Processed &amp; Stored Game Data</a></li>
+          <li class="policy-toc-item"><a href="#section-4">4. In-App Purchases &amp; Google Play Billing</a></li>
+          <li class="policy-toc-item"><a href="#section-5">5. Advertising via Google AdMob</a></li>
+          <li class="policy-toc-item"><a href="#section-6">6. Consent Management (EEA &amp; UK / GDPR)</a></li>
+          <li class="policy-toc-item"><a href="#section-7">7. United States Privacy Rights</a></li>
+          <li class="policy-toc-item"><a href="#section-8">8. Children's Privacy (COPPA &amp; GDPR-K)</a></li>
+          <li class="policy-toc-item"><a href="#section-9">9. Third-Party Data Processors</a></li>
+          <li class="policy-toc-item"><a href="#section-10">10. Data Retention &amp; Deletion Rights</a></li>
+          <li class="policy-toc-item"><a href="#section-11">11. Security Commitments</a></li>
+          <li class="policy-toc-item"><a href="#section-12">12. Changes to this Privacy Policy</a></li>
+          <li class="policy-toc-item"><a href="#section-13">13. Contact Information</a></li>
+        </ol>
+      </nav>
+
+      <!-- Section 1 -->
+      <section id="section-1" class="policy-section">
+        <h2>1. Developer Identification &amp; Overview</h2>
+        <p>
+          This Privacy Policy governs the mobile application <strong>QuizSky</strong> (Android Application ID: <code>com.oivapps.quizsky</code>), developed and published by <strong>OIVapps</strong> ("we", "us", or "our").
+        </p>
+        <p>
+          OIVapps is committed to transparent, privacy-respecting mobile application development. We believe in providing clear, truthful information regarding how your data is handled. We do not operate proprietary tracking servers, we do not require account registration, and we do not sell or trade your personal data.
+        </p>
+        <p>
+          For any privacy questions or data inquiries, you may contact us directly at <a href="mailto:oivtrlpm@gmail.com">oivtrlpm@gmail.com</a>.
+        </p>
+      </section>
+
+      <!-- Section 2 -->
+      <section id="section-2" class="policy-section">
+        <h2>2. Scope &amp; Target Audience</h2>
+        <p>
+          This policy applies to all users of the QuizSky application on Android devices.
+        </p>
+        <p>
+          The primary target markets for QuizSky are <strong>Europe (including the European Economic Area (EEA) and the United Kingdom)</strong> and the <strong>United States</strong>. The game content is localized in <strong>Bulgarian (BG)</strong>, <strong>Macedonian (MK)</strong>, and <strong>English (EN)</strong>.
+        </p>
+        <p>
+          QuizSky is designed as a general-interest visual knowledge and trivia quiz game. It does not contain mature content, gambling, violence, or content unsuitable for a general audience.
+        </p>
+      </section>
+
+      <!-- Section 3 -->
+      <section id="section-3" class="policy-section">
+        <h2>3. Locally Processed &amp; Stored Game Data</h2>
+        <p>
+          QuizSky is built upon a <strong>local-first, offline-capable architecture</strong>. The vast majority of application state is stored strictly on your device using a local SQLite database (<code>quiz_game.db</code>) and Android SharedPreferences. <strong>None of this data is transmitted to, synchronized with, or stored on OIVapps servers.</strong>
+        </p>
+
+        <div class="policy-table-container">
+          <table class="policy-table">
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Specific Data Items</th>
+                <th>Storage Mechanism</th>
+                <th>Purpose &amp; Destination</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Gameplay Progression</strong></td>
+                <td>Current level, completed question counts, level scores, high scores, answered question IDs, continuous checkpoint states.</td>
+                <td>Local SQLite Database</td>
+                <td>Stores player game progress and enables session resumption. Stored strictly on device.</td>
+              </tr>
+              <tr>
+                <td><strong>Game Economy</strong></td>
+                <td>Spendable coin balance, 5-life system count, passive regeneration timestamp (15m interval), unlimited lives pass expiry timestamp, free joker inventory (50/50 and Reveal Correct Answer).</td>
+                <td>Local SQLite Database</td>
+                <td>Maintains game economy balance, life regeneration timing, and joker items. Stored strictly on device.</td>
+              </tr>
+              <tr>
+                <td><strong>Rewards &amp; Events</strong></td>
+                <td>Daily reward calendar check-in dates, streak counts, comeback bonus timestamps, post-level reward wheel statuses.</td>
+                <td>Local SQLite Database</td>
+                <td>Calculates daily rewards and comeback bonuses deterministically. Stored strictly on device.</td>
+              </tr>
+              <tr>
+                <td><strong>Player Preferences</strong></td>
+                <td>Sound effects toggle (on/off), haptic vibration toggle (on/off), active interface and question language (BG, MK, EN).</td>
+                <td>Local SharedPreferences</td>
+                <td>Remembers user audio and language selections across sessions. Stored strictly on device.</td>
+              </tr>
+              <tr>
+                <td><strong>Transaction Receipts</strong></td>
+                <td>Unique Google Play purchase tokens (<code>purchase_token</code>), non-consumable ad-removal entitlement flag (<code>has_removed_interstitial_ads</code>).</td>
+                <td>Local SQLite Database</td>
+                <td>Validates idempotent delivery of purchased items and remembers ad-removal entitlement. Stored strictly on device.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          <strong>Data Erasure:</strong> You can permanently delete all locally stored data at any time by clearing the app data via your device settings (<em>Settings &rarr; Apps &rarr; QuizSky &rarr; Storage &rarr; Clear Data</em>) or by uninstalling the application.
+        </p>
+      </section>
+
+      <!-- Section 4 -->
+      <section id="section-4" class="policy-section">
+        <h2>4. In-App Purchases &amp; Google Play Billing</h2>
+        <p>
+          <em>Status: In-app store integration is scheduled for Phase 6B release.</em>
+        </p>
+        <p>
+          QuizSky offers optional in-app purchases (IAP) to enhance gameplay (such as coin packages, extra life refills, temporary unlimited lives passes, and permanent interstitial ad removal). All financial transactions are processed exclusively through the official <strong>Google Play Billing</strong> service provided by Google LLC.
+        </p>
+        <ul>
+          <li><strong>No Financial Data Collection:</strong> OIVapps never collects, processes, accesses, or stores your credit card numbers, bank account details, billing addresses, or payment credentials. All payment processing is securely managed by Google in accordance with the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>.</li>
+          <li><strong>Transaction Verification:</strong> When a purchase is completed, Google Play Billing transmits a cryptographically signed purchase token to the application on your device. The app verifies this token locally and registers it in SQLite to guarantee idempotent entitlement delivery (ensuring you are never credited twice or denied an entitlement due to network interruptions).</li>
+          <li><strong>Restoring Purchases:</strong> Non-consumable entitlements (such as <code>remove_interstitial_ads</code>) can be restored at any time on any authorized device using the "Възстановяване на покупки" ("Restore Purchases") button in the in-game Settings screen. Consumable items (coins and life refills) cannot be transferred across distinct installations in accordance with Google Play rules.</li>
+        </ul>
+      </section>
+
+      <!-- Section 5 -->
+      <section id="section-5" class="policy-section">
+        <h2>5. Advertising via Google AdMob</h2>
+        <p>
+          <em>Status: Production AdMob integration is scheduled for Phase 6B release.</em>
+        </p>
+        <p>
+          To keep QuizSky accessible for free, the game incorporates advertising provided by <strong>Google AdMob</strong> (Google LLC). Advertising in QuizSky adheres to strict player-friendly placement guardrails:
+        </p>
+        <ul>
+          <li><strong>Opt-In Rewarded Video Ads:</strong> Displayed strictly upon your voluntary request (e.g., when choosing to refill lives in the zero-lives dialog, claiming 15 minutes of unlimited lives, acquiring +100 spendable coins in the store, or multiplying first-clear level rewards). If you choose not to watch a rewarded video, the ad is never shown.</li>
+          <li><strong>Interstitial Ads:</strong> Transition advertisements displayed at predetermined natural breaks: standard level checkpoints (Q10 and Q20 artwork reveals) and upon completing a bonus challenge. Interstitials are strictly capped at a maximum of two presentations per standard level run.</li>
+          <li><strong>Permanent Ad Suppression:</strong> Purchasing the <code>remove_interstitial_ads</code> in-app entitlement permanently suppresses all interstitial advertisements across the entire game.</li>
+          <li><strong>Strict Prohibition on Banner Ads:</strong> In accordance with our visual art direction, persistent banner advertisements are strictly prohibited in QuizSky.</li>
+        </ul>
+        <p>
+          <strong>Information Processed by Google AdMob:</strong> When ad requests are made, Google AdMob may automatically collect and process certain device information, including:
+        </p>
+        <ul>
+          <li>The Google Advertising ID (GAID) of your Android device (subject to user consent and operating system controls).</li>
+          <li>Device IP address (used for general geographic localization, network fraud prevention, and regulatory compliance).</li>
+          <li>Device make, model, operating system version, and display specifications.</li>
+          <li>Diagnostic information and ad performance metrics (views, clicks, impressions).</li>
+        </ul>
+        <p>
+          To understand how Google processes advertising data and how you can control your advertising experience, please review:
+        </p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+          <li><a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a></li>
+        </ul>
+      </section>
+
+      <!-- Section 6 -->
+      <section id="section-6" class="policy-section">
+        <h2>6. Consent Management (EEA &amp; UK / GDPR)</h2>
+        <p>
+          <em>Status: Google UMP consent flow is scheduled for Phase 6B release.</em>
+        </p>
+        <p>
+          For players residing in the <strong>European Economic Area (EEA)</strong> and the <strong>United Kingdom (UK)</strong>, QuizSky complies with the General Data Protection Regulation (GDPR), the UK GDPR, and the ePrivacy Directive via the <strong>Google User Messaging Platform (UMP) SDK</strong>.
+        </p>
+        <ul>
+          <li><strong>Transparent Consent:</strong> Before personalized advertisements are served or device identifiers are accessed for advertising purposes, eligible European users are presented with a clear consent dialog detailing data processing purposes and partner technologies.</li>
+          <li><strong>Granular Choice:</strong> You have the right to grant full consent, refuse consent, or configure granular preferences regarding personalized vs. non-personalized advertising.</li>
+          <li><strong>Revoking or Updating Consent:</strong> You may modify or revoke your advertising consent at any time via the consent settings link provided in the game's Settings menu. When consent is denied or revoked, Google AdMob serves non-personalized contextual ads or restricted data processing ads in accordance with Google's EU User Consent Policy.</li>
+          <li><strong>Legal Bases for Processing:</strong>
+            <ul>
+              <li><em>Consent (Article 6(1)(a) GDPR):</em> Serving personalized ads and reading/storing advertising identifiers.</li>
+              <li><em>Contract Performance (Article 6(1)(b) GDPR):</em> Delivering core gameplay features, processing in-app purchases, and maintaining locally saved progression.</li>
+              <li><em>Legitimate Interests (Article 6(1)(f) GDPR):</em> Fraud detection, preventing duplicate purchase grants, securing application integrity, and serving contextual advertisements.</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section 7 -->
+      <section id="section-7" class="policy-section">
+        <h2>7. United States Privacy Rights</h2>
+        <p>
+          If you reside in the United States (including California under the <em>California Consumer Privacy Act / CPRA</em>, Virginia, Colorado, Connecticut, Utah, or other states with enacted privacy legislation), you possess specific privacy rights regarding your personal information:
+        </p>
+        <ul>
+          <li><strong>Right to Know &amp; Access:</strong> You have the right to know what categories of personal information are collected and processed.</li>
+          <li><strong>Right to Delete:</strong> You have the right to request deletion of personal information held by us or our service providers.</li>
+          <li><strong>Right to Opt-Out of Sale / Sharing:</strong> OIVapps does not sell your personal data for monetary consideration. Under California law, sharing identifiers with third-party ad networks for cross-context behavioral advertising may be defined as "sharing" or "sale." You may opt out of cross-context behavioral advertising by:
+            <ol>
+              <li>Opting out via the in-game consent dialog (where applicable).</li>
+              <li>Resetting or deleting your Google Advertising ID in Android Settings (<em>Settings &rarr; Google &rarr; Ads &rarr; Delete advertising ID</em>).</li>
+              <li>Enabling device-wide privacy signals such as "Opt out of Ads Personalization".</li>
+            </ol>
+          </li>
+          <li><strong>Non-Discrimination:</strong> We will never discriminate against you, alter gameplay quality, or adjust in-game pricing because you exercised any of your privacy rights.</li>
+        </ul>
+      </section>
+
+      <!-- Section 8 -->
+      <section id="section-8" class="policy-section">
+        <h2>8. Children's Privacy (COPPA &amp; GDPR-K)</h2>
+        <p>
+          Protecting the privacy of children is of paramount importance to OIVapps.
+        </p>
+        <ul>
+          <li><strong>General Audience Application:</strong> QuizSky is designed as a general-audience educational trivia game and is not directed specifically at children under the age of 13.</li>
+          <li><strong>No Collection of Children's Data:</strong> We do not knowingly collect, request, or solicit personal information from children under the age of 13 in the United States (pursuant to the Children's Online Privacy Protection Act, COPPA) or children under the age of 16 in the European Union (pursuant to GDPR-K), or the applicable age of digital consent in your jurisdiction.</li>
+          <li><strong>Parental Inquiries:</strong> If you are a parent or legal guardian and believe that your child has provided personal information to our services or third-party ad networks through the application without parental consent, please contact us immediately at <a href="mailto:oivtrlpm@gmail.com">oivtrlpm@gmail.com</a>. We will promptly take steps to delete any such data.</li>
+          <li><strong>Release Verification Note:</strong> Prior to release, OIVapps ensures that Google AdMob's child-directed treatment tags (<code>TagForChildDirectedTreatment</code> and <code>TagForUnderAgeOfConsent</code>) and Google Play Console's Families Policy declarations are fully synchronized with our content rating.</li>
+        </ul>
+      </section>
+
+      <!-- Section 9 -->
+      <section id="section-9" class="policy-section">
+        <h2>9. Third-Party Data Processors</h2>
+        <p>
+          QuizSky integrates strictly verified, industry-standard third-party SDKs provided by Google. Below is the comprehensive list of external service providers:
+        </p>
+
+        <div class="policy-table-container">
+          <table class="policy-table">
+            <thead>
+              <tr>
+                <th>Service Provider</th>
+                <th>Component / SDK</th>
+                <th>Data Categories Handled</th>
+                <th>Privacy Policy Link</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Google LLC / Google Ireland Ltd.</strong></td>
+                <td>Google Mobile Ads SDK (AdMob)</td>
+                <td>Advertising ID (GAID), IP address, device telemetry, ad views and interaction metrics.</td>
+                <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></td>
+              </tr>
+              <tr>
+                <td><strong>Google LLC / Google Ireland Ltd.</strong></td>
+                <td>Google User Messaging Platform (UMP)</td>
+                <td>Consent strings, region detection (EEA/UK), user consent choices.</td>
+                <td><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Partner Technologies</a></td>
+              </tr>
+              <tr>
+                <td><strong>Google LLC / Google Ireland Ltd.</strong></td>
+                <td>Google Play In-App Billing</td>
+                <td>Order numbers, purchase tokens, product SKUs, obfuscated account tokens. (No credit card data seen by OIVapps).</td>
+                <td><a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 10 -->
+      <section id="section-10" class="policy-section">
+        <h2>10. Data Retention &amp; Deletion Rights</h2>
+        <p>
+          <strong>Retention Period:</strong> Because game progression and preferences are stored strictly in local device storage, this information is retained on your device for as long as you maintain the application installed.
+        </p>
+        <p>
+          <strong>Immediate Self-Service Deletion:</strong> You can purge all stored gameplay data instantly by:
+        </p>
+        <ol>
+          <li>Opening your Android device's <strong>Settings</strong> app.</li>
+          <li>Navigating to <strong>Apps</strong> &rarr; <strong>QuizSky</strong>.</li>
+          <li>Selecting <strong>Storage &amp; cache</strong> &rarr; <strong>Clear storage / Clear data</strong>.</li>
+          <li>Or simply <strong>uninstalling</strong> QuizSky from your device.</li>
+        </ol>
+        <p>
+          For any data processed by third-party services (such as advertising logs retained by Google in accordance with statutory retention periods), please refer to the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <!-- Section 11 -->
+      <section id="section-11" class="policy-section">
+        <h2>11. Security Commitments</h2>
+        <p>
+          We take the security of your data seriously. Even though QuizSky does not maintain cloud databases or remote user accounts, we uphold stringent security measures:
+        </p>
+        <ul>
+          <li>All network communications with Google services (AdMob, Play Billing) utilize encrypted HTTPS / TLS 1.3 protocols.</li>
+          <li>Local SQLite databases employ structured parameterized queries to prevent data corruption.</li>
+          <li>Financial transactions are handled within Google's certified PCI-DSS compliant infrastructure.</li>
+          <li>The application codebase adheres to strict static analysis and regression testing standards to prevent security vulnerabilities.</li>
+        </ul>
+      </section>
+
+      <!-- Section 12 -->
+      <section id="section-12" class="policy-section">
+        <h2>12. Changes to this Privacy Policy</h2>
+        <p>
+          We may update our Privacy Policy periodically to reflect changes in our technical practices, game features, or legal requirements (such as following the Phase 6B production release).
+        </p>
+        <p>
+          Any revisions will be posted directly to this web page (<code>https://oleg-125.github.io/quizsky/privacy/</code>) with an updated "Last Updated" timestamp at the top of this document. We encourage you to review this page periodically to stay informed about our privacy practices.
+        </p>
+      </section>
+
+      <!-- Section 13 -->
+      <section id="section-13" class="policy-section">
+        <h2>13. Contact Information</h2>
+        <p>
+          If you have any questions, concerns, or requests regarding this Privacy Policy or OIVapps' data handling practices, please contact us at:
+        </p>
+        <div style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; margin-top: 1rem;">
+          <p style="margin-bottom: 0.35rem;"><strong>OIVapps</strong></p>
+          <p style="margin-bottom: 0.35rem;">Mobile Application Studio</p>
+          <p style="margin-bottom: 0.35rem;"><strong>Support &amp; Privacy Contact Email:</strong> <a href="mailto:oivtrlpm@gmail.com">oivtrlpm@gmail.com</a></p>
+          <p style="margin-bottom: 0;">We aim to respond to all legitimate privacy inquiries within 48 to 72 business hours.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span style="font-weight: 700; color: var(--text-primary); font-size: 1rem;">OIVapps</span>
+        <span>Independent Mobile Application Developer &bull; All rights reserved.</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="index.html">QuizSky Privacy Policy</a></li>
+        <li><a href="/app-ads.txt">app-ads.txt</a></li>
+        <li><a href="mailto:oivtrlpm@gmail.com">Contact Support</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /app-ads.txt
+Allow: /quizsky/privacy/
+
+Sitemap: https://oleg-125.github.io/
