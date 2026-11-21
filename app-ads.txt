@@ -7,6 +7,8 @@
 # This file is compliant with the IAB Tech Lab Authorized Digital Sellers for
 # Mobile Apps (app-ads.txt) specification.
 #
-# Production Google AdMob publisher account entries will be added here upon
-# completion of the AdMob console production setup in Phase 6B.
+# Production Google AdMob publisher account entries:
 # ==============================================================================
+
+google.com, pub-5155642166211112, DIRECT, f08c47fec0942fa0
+
