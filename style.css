@@ -72,6 +72,31 @@ a:hover {
    Header & Navigation
    =================================================================== */
 
+.site-skip {
+  position: absolute;
+  top: 0;
+  left: 0.5rem;
+  z-index: 9999;
+  transform: translateY(-150%);
+  padding: 0.75rem 1rem;
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--accent-cyan);
+  border-radius: var(--radius-sm);
+}
+
+.site-skip:focus {
+  transform: none;
+}
+
+.site-header a:focus-visible,
+.site-footer a:focus-visible,
+main a:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid var(--accent-cyan);
+  outline-offset: 3px;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -89,6 +114,8 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
 }
 
 .brand-logo {
@@ -123,8 +150,53 @@ a:hover {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.35rem;
   list-style: none;
+}
+
+.site-language {
+  margin: 0 0 1.5rem;
+}
+
+.site-language.centered {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.site-language ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-language.centered ul {
+  justify-content: center;
+}
+
+.site-language a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  text-decoration: underline;
+  background-color: rgba(17, 24, 39, 0.7);
+}
+
+.site-language a[aria-current="page"] {
+  border: 2px solid var(--accent-cyan);
+  font-weight: 700;
+  text-decoration: none;
+  background-color: rgba(56, 189, 248, 0.1);
 }
 
 .nav-link {
@@ -207,6 +279,8 @@ main {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+  max-width: 100%;
+  text-align: center;
   padding: 0.75rem 1.5rem;
   font-size: 0.95rem;
   font-weight: 600;
@@ -282,14 +356,14 @@ main {
 
 .grid-2 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 1.5rem;
   margin-bottom: 3rem;
 }
 
 .grid-3 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1.5rem;
   margin-bottom: 3rem;
 }
@@ -307,6 +381,8 @@ main {
   box-shadow: var(--shadow-lg);
   position: relative;
   overflow: hidden;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .featured-game-card::before {
@@ -336,18 +412,24 @@ main {
 }
 
 .game-app-icon {
-  width: 3.5rem;
-  height: 3.5rem;
-  border-radius: var(--radius-md);
-  background: linear-gradient(135deg, #0284c7 0%, #f59e0b 100%);
+  width: 4rem;
+  height: 4rem;
+  border-radius: 14px;
+  background-color: #070b18;
+  border: 1px solid rgba(56, 189, 248, 0.35);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #ffffff;
-  font-size: 1.8rem;
-  font-weight: 800;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
   flex-shrink: 0;
+}
+
+.game-app-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .game-name {
@@ -419,6 +501,7 @@ main {
   color: var(--text-primary);
   font-weight: 600;
   font-family: var(--font-mono);
+  overflow-wrap: anywhere;
 }
 
 .game-description {
@@ -430,7 +513,7 @@ main {
 
 .game-features-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 1rem;
   margin-bottom: 1.75rem;
 }
@@ -473,15 +556,56 @@ main {
   border-radius: var(--radius-lg);
   padding: 2.5rem;
   box-shadow: var(--shadow-lg);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .policy-breadcrumbs {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.5rem;
   font-size: 0.875rem;
   color: var(--text-muted);
   margin-bottom: 1.5rem;
+}
+
+.deletion-cta-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin: 1.25rem 0 1.75rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.deletion-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1rem;
+  margin: 1rem 0;
+}
+
+.subject-box {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.75rem;
+}
+
+.step-list {
+  margin: 0.75rem 0 1.25rem 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.975rem;
+}
+
+.step-list li {
+  margin-bottom: 0.55rem;
 }
 
 .policy-header {
@@ -504,6 +628,11 @@ main {
   gap: 1.25rem;
   font-size: 0.875rem;
   color: var(--text-muted);
+}
+
+.policy-meta-item {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .policy-meta-item strong {
@@ -557,13 +686,14 @@ main {
 .policy-toc-list {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 0.4rem 1.5rem;
   counter-reset: toc-counter;
 }
 
 .policy-toc-item {
   font-size: 0.9rem;
+  min-width: 0;
 }
 
 .policy-toc-item a {
@@ -580,6 +710,8 @@ main {
 .policy-section {
   margin-bottom: 2.5rem;
   scroll-margin-top: 5rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .policy-section h2 {
@@ -741,7 +873,7 @@ code {
   }
 
   .nav-links {
-    gap: 1rem;
+    gap: 0.5rem 1rem;
     font-size: 0.875rem;
   }
 
@@ -760,7 +892,7 @@ code {
   .game-app-icon {
     width: 3rem;
     height: 3rem;
-    font-size: 1.5rem;
+    border-radius: 10px;
   }
 
   .game-name {

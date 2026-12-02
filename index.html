@@ -3,11 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OIVapps — Mobile Game Development Studio</title>
-  <meta name="description" content="Official website of OIVapps, independent mobile game studio creating engaging, visual casual trivia games including QuizSky.">
+  <title>OIVapps — Independent Mobile Application Developer</title>
+  <meta name="description" content="Official website of OIVapps, independent mobile application developer creating engaging, visual casual trivia games including QuizSky.">
+  <link rel="icon" type="image/png" href="assets/quizsky-icon.png">
+  <link rel="canonical" href="https://oleg-125.github.io/">
+  <link rel="alternate" hreflang="en" href="https://oleg-125.github.io/">
+  <link rel="alternate" hreflang="bg" href="https://oleg-125.github.io/bg.html">
+  <link rel="alternate" hreflang="mk" href="https://oleg-125.github.io/mk.html">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="site-skip" href="#main-content">Skip to main content</a>
 
   <!-- Site Navigation Header -->
   <header class="site-header">
@@ -21,6 +27,7 @@
           <li><a href="#games" class="nav-link">Games</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="quizsky/privacy/" class="nav-link">Privacy Policy</a></li>
+          <li><a href="quizsky/delete-data/" class="nav-link">Data Deletion</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -28,11 +35,20 @@
   </header>
 
   <!-- Main Content Container -->
-  <main>
+  <main id="main-content" tabindex="-1">
+
+    <nav class="site-language centered" aria-label="Website language">
+      <strong>Language</strong>
+      <ul>
+        <li><a href="index.html" lang="en" hreflang="en" aria-current="page">English</a></li>
+        <li><a href="bg.html" lang="bg" hreflang="bg">Български</a></li>
+        <li><a href="mk.html" lang="mk" hreflang="mk">Македонски</a></li>
+      </ul>
+    </nav>
 
     <!-- Hero Section -->
     <section class="hero">
-      <div class="hero-tag">Independent Mobile Studio</div>
+      <div class="hero-tag">Independent Mobile Developer</div>
       <h1 class="hero-title">Crafting Engaging &amp; Visual Mobile Experiences</h1>
       <p class="hero-subtitle">
         OIVapps develops focused, player-centric mobile games combining visual richness, thoughtful game loops, and robust offline-first architecture.
@@ -47,14 +63,16 @@
     <section id="games">
       <div class="section-header">
         <h2 class="section-title">Featured Mobile Applications</h2>
-        <p class="section-desc">Explore our current titles and upcoming releases.</p>
+        <p class="section-desc">Explore current titles and upcoming releases.</p>
       </div>
 
       <!-- QuizSky Showcase Card -->
       <article class="featured-game-card">
         <div class="game-card-header">
           <div class="game-title-group">
-            <div class="game-app-icon" aria-hidden="true">🎯</div>
+            <div class="game-app-icon">
+              <img src="assets/quizsky-icon.png" alt="QuizSky application icon" width="64" height="64">
+            </div>
             <div>
               <h3 class="game-name">QuizSky</h3>
               <p class="game-tagline">The Visual Trivia &amp; Knowledge Adventure</p>
@@ -80,7 +98,7 @@
           </div>
           <div class="game-meta-item">
             <span class="game-meta-label">Markets:</span>
-            <span class="game-meta-value">Europe (EEA &amp; UK) &amp; United States</span>
+            <span class="game-meta-value">Europe (EEA &amp; UK), North Macedonia &amp; United States</span>
           </div>
         </div>
 
@@ -109,6 +127,7 @@
 
         <div class="game-actions">
           <a href="quizsky/privacy/" class="btn btn-primary">QuizSky Privacy Policy</a>
+          <a href="quizsky/delete-data/" class="btn btn-secondary">Data Deletion</a>
           <span style="font-size: 0.875rem; color: var(--text-muted);">
             <em>Notice: QuizSky is currently in internal QA and preparation for Google Play closed testing. Public store availability will be announced upon launch.</em>
           </span>
@@ -127,7 +146,7 @@
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Player-Friendly Design</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            We believe mobile games should respect players' time and device resources. Our games feature optional, non-intrusive monetization and fully playable offline single-player experiences.
+            Mobile games should respect players' time and device resources. QuizSky features optional, non-intrusive monetization and a fully playable offline single-player experience.
           </p>
         </div>
         <div class="card">
@@ -139,7 +158,7 @@
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Transparent Privacy</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            Zero hidden tracking, no unnecessary account friction, and strict adherence to European GDPR, UK privacy legislation, and US state privacy frameworks.
+            No developer-operated account database, clear self-service data controls, and transparent privacy disclosures covering European GDPR, UK privacy rules, and applicable US state frameworks.
           </p>
         </div>
       </div>
@@ -150,7 +169,7 @@
       <div class="contact-card">
         <h2 style="font-size: 1.6rem; color: var(--text-primary); margin-bottom: 0.5rem;">Support &amp; Developer Inquiries</h2>
         <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
-          Whether you are an internal tester, player, or business partner, our support team is available to assist with inquiries, feedback, and privacy questions.
+          Whether you are an internal tester, player, or business partner, OIVapps is available to assist with inquiries, feedback, and privacy or data deletion requests.
         </p>
         <div class="contact-email-box">
           <span>✉</span>
@@ -171,6 +190,7 @@
       <ul class="footer-links">
         <li><a href="/">Home</a></li>
         <li><a href="quizsky/privacy/">QuizSky Privacy Policy</a></li>
+        <li><a href="quizsky/delete-data/">Data Deletion</a></li>
         <li><a href="/app-ads.txt">app-ads.txt</a></li>
         <li><a href="mailto:oivtrlpm@gmail.com">Contact Support</a></li>
       </ul>

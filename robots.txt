@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Allow: /app-ads.txt
 Allow: /quizsky/privacy/
+Allow: /quizsky/delete-data/
 
 Sitemap: https://oleg-125.github.io/

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OIVapps — Самостоятелен разработчик на мобилни приложения</title>
+  <meta name="description" content="Официален уебсайт на OIVapps — самостоятелен разработчик на мобилни приложения, създател на визуалната викторина QuizSky.">
+  <link rel="icon" type="image/png" href="assets/quizsky-icon.png">
+  <link rel="canonical" href="https://oleg-125.github.io/bg.html">
+  <link rel="alternate" hreflang="en" href="https://oleg-125.github.io/">
+  <link rel="alternate" hreflang="bg" href="https://oleg-125.github.io/bg.html">
+  <link rel="alternate" hreflang="mk" href="https://oleg-125.github.io/mk.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="site-skip" href="#main-content">Към основното съдържание</a>
+
+  <!-- Навигация на сайта -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="bg.html" class="brand-logo" aria-label="OIVapps — Начало">
+        <span class="brand-badge">O</span>
+        <span>OIVapps</span>
+      </a>
+      <nav aria-label="Основна навигация">
+        <ul class="nav-links">
+          <li><a href="#games" class="nav-link">Игри</a></li>
+          <li><a href="#about" class="nav-link">За нас</a></li>
+          <li><a href="quizsky/privacy/bg.html" class="nav-link">Политика за поверителност</a></li>
+          <li><a href="quizsky/delete-data/bg.html" class="nav-link">Изтриване на данни</a></li>
+          <li><a href="#contact" class="nav-link">Контакт</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основно съдържание -->
+  <main id="main-content" tabindex="-1">
+
+    <nav class="site-language centered" aria-label="Език на сайта">
+      <strong>Език</strong>
+      <ul>
+        <li><a href="index.html" lang="en" hreflang="en">English</a></li>
+        <li><a href="bg.html" lang="bg" hreflang="bg" aria-current="page">Български</a></li>
+        <li><a href="mk.html" lang="mk" hreflang="mk">Македонски</a></li>
+      </ul>
+    </nav>
+
+    <!-- Въведение -->
+    <section class="hero">
+      <div class="hero-tag">Самостоятелен разработчик на мобилни приложения</div>
+      <h1 class="hero-title">Създаване на завладяващи и визуални мобилни игри</h1>
+      <p class="hero-subtitle">
+        OIVapps разработва мобилни игри, ориентирани към играчите — с богато визуално съдържание, обмислена игрова механика и надеждна архитектура за игра без интернет.
+      </p>
+      <div class="hero-actions">
+        <a href="#games" class="btn btn-primary">Разгледайте игрите</a>
+        <a href="#contact" class="btn btn-secondary">Свържете се с нас</a>
+      </div>
+    </section>
+
+    <!-- Игри -->
+    <section id="games">
+      <div class="section-header">
+        <h2 class="section-title">Мобилни приложения</h2>
+        <p class="section-desc">Разгледайте текущите заглавия и предстоящите издания.</p>
+      </div>
+
+      <!-- Карта на QuizSky -->
+      <article class="featured-game-card">
+        <div class="game-card-header">
+          <div class="game-title-group">
+            <div class="game-app-icon">
+              <img src="assets/quizsky-icon.png" alt="Икона на приложението QuizSky" width="64" height="64">
+            </div>
+            <div>
+              <h3 class="game-name">QuizSky</h3>
+              <p class="game-tagline">Визуалното приключение за знания и викторини</p>
+            </div>
+          </div>
+          <div>
+            <span class="status-badge in-development">В активна разработка &bull; Вътрешно тестване</span>
+          </div>
+        </div>
+
+        <div class="game-meta-list">
+          <div class="game-meta-item">
+            <span class="game-meta-label">Идентификатор:</span>
+            <span class="game-meta-value">com.oivapps.quizsky</span>
+          </div>
+          <div class="game-meta-item">
+            <span class="game-meta-label">Платформа:</span>
+            <span class="game-meta-value">Android (Flutter)</span>
+          </div>
+          <div class="game-meta-item">
+            <span class="game-meta-label">Езици:</span>
+            <span class="game-meta-value">Български (BG) &bull; Македонски (MK) &bull; Английски (EN)</span>
+          </div>
+          <div class="game-meta-item">
+            <span class="game-meta-label">Пазари:</span>
+            <span class="game-meta-value">Европа (ЕИП и Обединено кралство), Северна Македония и САЩ</span>
+          </div>
+        </div>
+
+        <p class="game-description">
+          <strong>QuizSky</strong> е динамична визуална викторина, създадена с Flutter. Изградена около принципа „Всеки въпрос има изображение“, играта потапя играчите в знания от 8 основни категории: География, История, Наука, Кино, Спорт, Музика, Литература и Общи знания.
+        </p>
+
+        <div class="game-features-grid">
+          <div class="feature-pill">
+            <div class="feature-pill-title">Визуална викторина</div>
+            <div class="feature-pill-desc">Всеки въпрос включва авторска илюстрация или снимка с постепенно радиално разкриване.</div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill-title">Офлайн на първо място</div>
+            <div class="feature-pill-desc">Самостоятелен режим с транзакционно SQLite съхранение на напредъка и игровата икономика.</div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill-title">Задълбочен геймплей</div>
+            <div class="feature-pill-desc">Непрекъснати нива от 30 въпроса, серии от верни отговори, жокери и бонус предизвикателства за време.</div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill-title">Многоезичност</div>
+            <div class="feature-pill-desc">Напълно локализирани въпроси, отговори и интерфейс на български, македонски и английски език.</div>
+          </div>
+        </div>
+
+        <div class="game-actions">
+          <a href="quizsky/privacy/bg.html" class="btn btn-primary">Политика за поверителност</a>
+          <a href="quizsky/delete-data/bg.html" class="btn btn-secondary">Изтриване на данни</a>
+          <span style="font-size: 0.875rem; color: var(--text-muted);">
+            <em>Бележка: QuizSky в момента преминава вътрешна проверка и подготовка за затворено тестване в Google Play. Публичната наличност в магазина ще бъде обявена при пускането.</em>
+          </span>
+        </div>
+      </article>
+    </section>
+
+    <!-- За разработчика -->
+    <section id="about">
+      <div class="section-header">
+        <h2 class="section-title">За OIVapps</h2>
+        <p class="section-desc">Самостоятелна разработка с безкомпромисен фокус върху качеството.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Дизайн за играчите</h3>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">
+            Мобилните игри трябва да уважават времето на играча и ресурсите на устройството. QuizSky предлага доброволна, ненатрапчива монетизация и пълноценна офлайн игра.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Инженерна прецизност</h3>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">
+            Изградено по съвременните стандарти на Flutter с предвидимо транзакционно състояние, автоматизирани тестове и надеждно локално съхранение на данните.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Прозрачна поверителност</h3>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">
+            Без база данни с акаунти при разработчика, с ясни инструкции за управление и изтриване на данните и прозрачна политика съгласно GDPR и приложимите изисквания.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Поддръжка и контакт -->
+    <section id="contact">
+      <div class="contact-card">
+        <h2 style="font-size: 1.6rem; color: var(--text-primary); margin-bottom: 0.5rem;">Поддръжка и контакти</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+          Независимо дали сте тестер, играч или партньор, можете да се свържете с OIVapps за въпроси, обратна връзка и искания за поверителност или изтриване на данни.
+        </p>
+        <div class="contact-email-box">
+          <span>✉</span>
+          <a href="mailto:oivtrlpm@gmail.com" style="color: inherit; text-decoration: none;">oivtrlpm@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Долен колонтитул -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span style="font-weight: 700; color: var(--text-primary); font-size: 1rem;">OIVapps</span>
+        <span>Самостоятелен разработчик на мобилни приложения &bull; Всички права запазени.</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="bg.html">Начало</a></li>
+        <li><a href="quizsky/privacy/bg.html">QuizSky — Политика за поверителност</a></li>
+        <li><a href="quizsky/delete-data/bg.html">Изтриване на данни</a></li>
+        <li><a href="/app-ads.txt">app-ads.txt</a></li>
+        <li><a href="mailto:oivtrlpm@gmail.com">Контакт за поддръжка</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
