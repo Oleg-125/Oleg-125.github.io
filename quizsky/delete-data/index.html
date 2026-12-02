@@ -11,6 +11,61 @@
   <link rel="alternate" hreflang="bg" href="https://oleg-125.github.io/quizsky/delete-data/bg.html">
   <link rel="alternate" hreflang="mk" href="https://oleg-125.github.io/quizsky/delete-data/mk.html">
   <link rel="stylesheet" href="../../style.css">
+  <style>
+    .deletion-cta-actions .btn { min-height: 44px; }
+    .sender-note {
+      margin: 0.75rem 0 0;
+      padding: 0.65rem 0.85rem;
+      border-left: 3px solid var(--accent-cyan);
+      background-color: rgba(56, 189, 248, 0.08);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+    .copy-feedback {
+      min-height: 1.35rem;
+      margin: 0.65rem 0 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .copy-feedback.is-success { color: #34d399; }
+    .copy-feedback.is-fallback { color: var(--accent-amber-light); }
+    .manual-copy-details {
+      margin-top: 0.75rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-primary);
+      padding: 0.65rem 0.85rem;
+    }
+    .manual-copy-details summary {
+      cursor: pointer;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      font-size: 0.925rem;
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+    }
+    .manual-copy-label {
+      display: block;
+      margin: 0.65rem 0 0.35rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .manual-copy-textarea {
+      width: 100%;
+      min-height: 11rem;
+      padding: 0.75rem;
+      background-color: var(--bg-secondary);
+      color: var(--text-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      resize: vertical;
+    }
+  </style>
 </head>
 <body>
   <a class="site-skip" href="#delete-main">Skip to data deletion instructions</a>
@@ -91,12 +146,32 @@
         <div class="deletion-cta-card">
           <h3 style="margin-top: 0; color: var(--text-primary);">Send a QuizSky Data Deletion Request</h3>
           <p style="margin-bottom: 0.75rem;">
-            Use the button below to open your email app with the dedicated QuizSky deletion subject, or write directly to <code>oivtrlpm@gmail.com</code>.
+            Choose how you would like to prepare your request to <code>oivtrlpm@gmail.com</code>. Nothing is sent automatically until you review and send the message yourself.
           </p>
           <div class="deletion-cta-actions">
-            <a class="btn btn-primary" href="mailto:oivtrlpm@gmail.com?subject=QuizSky%20Data%20Deletion%20Request&amp;body=Hello%20OIVapps%2C%0A%0AI%20am%20requesting%20deletion%20of%20personal%20data%20associated%20with%20QuizSky%20%28com.oivapps.quizsky%29%20held%20or%20controlled%20by%20OIVapps.%0A%0APreferred%20language%3A%20English%0APrior%20support%20email%20address%20%28if%20different%29%3A%20%0ADetails%20of%20request%3A%20">Email QuizSky Data Deletion Request</a>
+            <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://accounts.google.com/AccountChooser?service=mail&amp;continue=https%3A%2F%2Fmail.google.com%2Fmail%2F%3Fview%3Dcm%26fs%3D1%26to%3Doivtrlpm%2540gmail.com%26su%3DQuizSky%2520Data%2520Deletion%2520Request%26body%3DHello%2520OIVapps%252C%250A%250AI%2520am%2520requesting%2520deletion%2520of%2520personal%2520data%2520associated%2520with%2520QuizSky%2520%2528com.oivapps.quizsky%2529%2520held%2520or%2520controlled%2520by%2520OIVapps.%250A%250APreferred%2520language%253A%2520English%250APrior%2520support%2520email%2520address%2520%2528if%2520different%2529%253A%2520%250ADetails%2520of%2520request%253A%2520">Open in Gmail</a>
+            <a class="btn btn-secondary" href="mailto:oivtrlpm@gmail.com?subject=QuizSky%20Data%20Deletion%20Request&amp;body=Hello%20OIVapps%2C%0A%0AI%20am%20requesting%20deletion%20of%20personal%20data%20associated%20with%20QuizSky%20%28com.oivapps.quizsky%29%20held%20or%20controlled%20by%20OIVapps.%0A%0APreferred%20language%3A%20English%0APrior%20support%20email%20address%20%28if%20different%29%3A%20%0ADetails%20of%20request%3A%20">Open in email app</a>
+            <button type="button" id="copy-request-btn" class="btn btn-secondary">Copy request</button>
             <a class="btn btn-secondary" href="../privacy/">Read Privacy Policy</a>
           </div>
+          <p class="sender-note">
+            <strong>Before sending:</strong> Please check the active sender address ("From") in your email window to make sure you are sending from your intended account. Depending on your browser or mobile app session, Gmail may open your currently active account without prompting to switch; if you use multiple accounts or another email provider, use <strong>Copy request</strong> and send manually from your chosen account.
+          </p>
+          <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+          <details id="manual-copy-details" class="manual-copy-details">
+            <summary>Manual copy fallback (recipient, subject &amp; message text)</summary>
+            <label for="manual-copy-textarea" class="manual-copy-label">Copy the text below into a new email from your preferred account:</label>
+            <textarea id="manual-copy-textarea" class="manual-copy-textarea" readonly>To: oivtrlpm@gmail.com
+Subject: QuizSky Data Deletion Request
+
+Hello OIVapps,
+
+I am requesting deletion of personal data associated with QuizSky (com.oivapps.quizsky) held or controlled by OIVapps.
+
+Preferred language: English
+Prior support email address (if different): 
+Details of request: </textarea>
+          </details>
           <div class="subject-box">
             <div><strong>Recipient:</strong> <code>oivtrlpm@gmail.com</code></div>
             <div><strong>Recommended subject:</strong> <code>QuizSky Data Deletion Request</code></div>
@@ -286,5 +361,61 @@
       </ul>
     </div>
   </footer>
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-request-btn');
+      var feedback = document.getElementById('copy-feedback');
+      var details = document.getElementById('manual-copy-details');
+      var textarea = document.getElementById('manual-copy-textarea');
+      if (!btn || !feedback || !details || !textarea) return;
+
+      function showSuccess() {
+        feedback.textContent = 'Request details (recipient, subject, and message) copied to clipboard.';
+        feedback.className = 'copy-feedback is-success';
+      }
+
+      function showFallback() {
+        details.open = true;
+        textarea.focus();
+        textarea.select();
+        feedback.textContent = 'Clipboard access is unavailable. Please copy the text from the box below manually.';
+        feedback.className = 'copy-feedback is-fallback';
+      }
+
+      function tryExecCopy(text) {
+        try {
+          var temp = document.createElement('textarea');
+          temp.value = text;
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'fixed';
+          temp.style.opacity = '0';
+          document.body.appendChild(temp);
+          temp.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(temp);
+          return !!ok;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      btn.addEventListener('click', function () {
+        var text = textarea.value;
+        if (window.isSecureContext && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showSuccess, function () {
+            if (tryExecCopy(text)) {
+              showSuccess();
+            } else {
+              showFallback();
+            }
+          });
+        } else if (tryExecCopy(text)) {
+          showSuccess();
+        } else {
+          showFallback();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

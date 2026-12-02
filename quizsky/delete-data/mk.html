@@ -11,6 +11,61 @@
   <link rel="alternate" hreflang="bg" href="https://oleg-125.github.io/quizsky/delete-data/bg.html">
   <link rel="alternate" hreflang="mk" href="https://oleg-125.github.io/quizsky/delete-data/mk.html">
   <link rel="stylesheet" href="../../style.css">
+  <style>
+    .deletion-cta-actions .btn { min-height: 44px; }
+    .sender-note {
+      margin: 0.75rem 0 0;
+      padding: 0.65rem 0.85rem;
+      border-left: 3px solid var(--accent-cyan);
+      background-color: rgba(56, 189, 248, 0.08);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+    .copy-feedback {
+      min-height: 1.35rem;
+      margin: 0.65rem 0 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .copy-feedback.is-success { color: #34d399; }
+    .copy-feedback.is-fallback { color: var(--accent-amber-light); }
+    .manual-copy-details {
+      margin-top: 0.75rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-primary);
+      padding: 0.65rem 0.85rem;
+    }
+    .manual-copy-details summary {
+      cursor: pointer;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      font-size: 0.925rem;
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+    }
+    .manual-copy-label {
+      display: block;
+      margin: 0.65rem 0 0.35rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .manual-copy-textarea {
+      width: 100%;
+      min-height: 11rem;
+      padding: 0.75rem;
+      background-color: var(--bg-secondary);
+      color: var(--text-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      resize: vertical;
+    }
+  </style>
 </head>
 <body>
   <a class="site-skip" href="#delete-main">Кон упатствата за бришење податоци</a>
@@ -91,12 +146,32 @@
         <div class="deletion-cta-card">
           <h3 style="margin-top: 0; color: var(--text-primary);">Испратете барање за бришење податоци за QuizSky</h3>
           <p style="margin-bottom: 0.75rem;">
-            Користете го копчето подолу за да ја отворите вашата апликација за е-пошта со соодветниот наслов, или пишете директно на <code>oivtrlpm@gmail.com</code>.
+            Изберете како сакате да го подготвите вашето барање до <code>oivtrlpm@gmail.com</code>. Ништо не се испраќа автоматски додека самите не ја прегледате и испратите пораката.
           </p>
           <div class="deletion-cta-actions">
-            <a class="btn btn-primary" href="mailto:oivtrlpm@gmail.com?subject=QuizSky%20Data%20Deletion%20Request%20-%20%D0%91%D1%80%D0%B8%D1%88%D0%B5%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D1%86%D0%B8&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%BE%20OIVapps%2C%0A%0A%D0%91%D0%B0%D1%80%D0%B0%D0%BC%20%D0%B1%D1%80%D0%B8%D1%88%D0%B5%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BB%D0%B8%D1%87%D0%BD%D0%B8%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D1%86%D0%B8%20%D0%BF%D0%BE%D0%B2%D1%80%D0%B7%D0%B0%D0%BD%D0%B8%20%D1%81%D0%BE%20QuizSky%20%28com.oivapps.quizsky%29%20%D1%88%D1%82%D0%BE%20%D0%B3%D0%B8%20%D1%87%D1%83%D0%B2%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%B8%D1%80%D0%B0%20OIVapps.%0A%0A%D0%9F%D1%80%D0%B5%D1%82%D0%BF%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D0%BD%20%D1%98%D0%B0%D0%B7%D0%B8%D0%BA%3A%20%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%0A%D0%9F%D1%80%D0%B5%D1%82%D1%85%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%B5-%D0%BF%D0%BE%D1%88%D1%82%D0%B0%20%D0%B7%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%20%28%D0%B0%D0%BA%D0%BE%20%D0%B5%20%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%BD%D0%B0%29%3A%20%0A%D0%94%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%20%D0%B7%D0%B0%20%D0%B1%D0%B0%D1%80%D0%B0%D1%9A%D0%B5%D1%82%D0%BE%3A%20">Испрати е-пошта за бришење податоци</a>
+            <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://accounts.google.com/AccountChooser?service=mail&amp;continue=https%3A%2F%2Fmail.google.com%2Fmail%2F%3Fview%3Dcm%26fs%3D1%26to%3Doivtrlpm%2540gmail.com%26su%3DQuizSky%2520Data%2520Deletion%2520Request%2520-%2520%25D0%2591%25D1%2580%25D0%25B8%25D1%2588%25D0%25B5%25D1%259A%25D0%25B5%2520%25D0%25BD%25D0%25B0%2520%25D0%25BF%25D0%25BE%25D0%25B4%25D0%25B0%25D1%2582%25D0%25BE%25D1%2586%25D0%25B8%26body%3D%25D0%2597%25D0%25B4%25D1%2580%25D0%25B0%25D0%25B2%25D0%25BE%2520OIVapps%252C%250A%250A%25D0%2591%25D0%25B0%25D1%2580%25D0%25B0%25D0%25BC%2520%25D0%25B1%25D1%2580%25D0%25B8%25D1%2588%25D0%25B5%25D1%259A%25D0%25B5%2520%25D0%25BD%25D0%25B0%2520%25D0%25BB%25D0%25B8%25D1%2587%25D0%25BD%25D0%25B8%2520%25D0%25BF%25D0%25BE%25D0%25B4%25D0%25B0%25D1%2582%25D0%25BE%25D1%2586%25D0%25B8%2520%25D0%25BF%25D0%25BE%25D0%25B2%25D1%2580%25D0%25B7%25D0%25B0%25D0%25BD%25D0%25B8%2520%25D1%2581%25D0%25BE%2520QuizSky%2520%2528com.oivapps.quizsky%2529%2520%25D1%2588%25D1%2582%25D0%25BE%2520%25D0%25B3%25D0%25B8%2520%25D1%2587%25D1%2583%25D0%25B2%25D0%25B0%2520%25D0%25B8%25D0%25BB%25D0%25B8%2520%25D0%25BA%25D0%25BE%25D0%25BD%25D1%2582%25D1%2580%25D0%25BE%25D0%25BB%25D0%25B8%25D1%2580%25D0%25B0%2520OIVapps.%250A%250A%25D0%259F%25D1%2580%25D0%25B5%25D1%2582%25D0%25BF%25D0%25BE%25D1%2587%25D0%25B8%25D1%2582%25D0%25B0%25D0%25BD%2520%25D1%2598%25D0%25B0%25D0%25B7%25D0%25B8%25D0%25BA%253A%2520%25D0%259C%25D0%25B0%25D0%25BA%25D0%25B5%25D0%25B4%25D0%25BE%25D0%25BD%25D1%2581%25D0%25BA%25D0%25B8%250A%25D0%259F%25D1%2580%25D0%25B5%25D1%2582%25D1%2585%25D0%25BE%25D0%25B4%25D0%25BD%25D0%25B0%2520%25D0%25B5-%25D0%25BF%25D0%25BE%25D1%2588%25D1%2582%25D0%25B0%2520%25D0%25B7%25D0%25B0%2520%25D0%25BA%25D0%25BE%25D0%25BD%25D1%2582%25D0%25B0%25D0%25BA%25D1%2582%2520%2528%25D0%25B0%25D0%25BA%25D0%25BE%2520%25D0%25B5%2520%25D1%2580%25D0%25B0%25D0%25B7%25D0%25BB%25D0%25B8%25D1%2587%25D0%25BD%25D0%25B0%2529%253A%2520%250A%25D0%2594%25D0%25B5%25D1%2582%25D0%25B0%25D0%25BB%25D0%25B8%2520%25D0%25B7%25D0%25B0%2520%25D0%25B1%25D0%25B0%25D1%2580%25D0%25B0%25D1%259A%25D0%25B5%25D1%2582%25D0%25BE%253A%2520">Отвори во Gmail</a>
+            <a class="btn btn-secondary" href="mailto:oivtrlpm@gmail.com?subject=QuizSky%20Data%20Deletion%20Request%20-%20%D0%91%D1%80%D0%B8%D1%88%D0%B5%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D1%86%D0%B8&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%BE%20OIVapps%2C%0A%0A%D0%91%D0%B0%D1%80%D0%B0%D0%BC%20%D0%B1%D1%80%D0%B8%D1%88%D0%B5%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BB%D0%B8%D1%87%D0%BD%D0%B8%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D1%86%D0%B8%20%D0%BF%D0%BE%D0%B2%D1%80%D0%B7%D0%B0%D0%BD%D0%B8%20%D1%81%D0%BE%20QuizSky%20%28com.oivapps.quizsky%29%20%D1%88%D1%82%D0%BE%20%D0%B3%D0%B8%20%D1%87%D1%83%D0%B2%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%B8%D1%80%D0%B0%20OIVapps.%0A%0A%D0%9F%D1%80%D0%B5%D1%82%D0%BF%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D0%BD%20%D1%98%D0%B0%D0%B7%D0%B8%D0%BA%3A%20%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%0A%D0%9F%D1%80%D0%B5%D1%82%D1%85%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%B5-%D0%BF%D0%BE%D1%88%D1%82%D0%B0%20%D0%B7%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%20%28%D0%B0%D0%BA%D0%BE%20%D0%B5%20%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%BD%D0%B0%29%3A%20%0A%D0%94%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%20%D0%B7%D0%B0%20%D0%B1%D0%B0%D1%80%D0%B0%D1%9A%D0%B5%D1%82%D0%BE%3A%20">Отвори во апликација за е-пошта</a>
+            <button type="button" id="copy-request-btn" class="btn btn-secondary">Копирај го барањето</button>
             <a class="btn btn-secondary" href="../privacy/mk.html">Политика за приватност</a>
           </div>
+          <p class="sender-note">
+            <strong>Пред испраќање:</strong> Проверете ја активната адреса на испраќачот („Од“ / „From“) во прозорецот за е-пошта за да бидете сигурни дека испраќате од саканата сметка. Во зависност од прелистувачот или мобилната апликација, Gmail може да ја отвори вашата тековно активна сметка без да побара промена; доколку користите повеќе сметки или друг сервис за е-пошта, изберете <strong>Копирај го барањето</strong> и испратете рачно од избраната сметка.
+          </p>
+          <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+          <details id="manual-copy-details" class="manual-copy-details">
+            <summary>Рачно копирање (примач, наслов и текст на барањето)</summary>
+            <label for="manual-copy-textarea" class="manual-copy-label">Копирајте го текстот подолу во нова е-порака од вашата претпочитана сметка:</label>
+            <textarea id="manual-copy-textarea" class="manual-copy-textarea" readonly>Примач: oivtrlpm@gmail.com
+Наслов: QuizSky Data Deletion Request - Бришење на податоци
+
+Здраво OIVapps,
+
+Барам бришење на лични податоци поврзани со QuizSky (com.oivapps.quizsky) што ги чува или контролира OIVapps.
+
+Претпочитан јазик: Македонски
+Претходна е-пошта за контакт (ако е различна): 
+Детали за барањето: </textarea>
+          </details>
           <div class="subject-box">
             <div><strong>Примач:</strong> <code>oivtrlpm@gmail.com</code></div>
             <div><strong>Препорачан наслов (Subject):</strong> <code>QuizSky Data Deletion Request - Бришење на податоци</code></div>
@@ -286,5 +361,61 @@
       </ul>
     </div>
   </footer>
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-request-btn');
+      var feedback = document.getElementById('copy-feedback');
+      var details = document.getElementById('manual-copy-details');
+      var textarea = document.getElementById('manual-copy-textarea');
+      if (!btn || !feedback || !details || !textarea) return;
+
+      function showSuccess() {
+        feedback.textContent = 'Податоците за барањето (примач, наслов и текст) се копирани во клипбордот.';
+        feedback.className = 'copy-feedback is-success';
+      }
+
+      function showFallback() {
+        details.open = true;
+        textarea.focus();
+        textarea.select();
+        feedback.textContent = 'Пристапот до клипбордот не е достапен. Ве молиме рачно копирајте го текстот од полето подолу.';
+        feedback.className = 'copy-feedback is-fallback';
+      }
+
+      function tryExecCopy(text) {
+        try {
+          var temp = document.createElement('textarea');
+          temp.value = text;
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'fixed';
+          temp.style.opacity = '0';
+          document.body.appendChild(temp);
+          temp.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(temp);
+          return !!ok;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      btn.addEventListener('click', function () {
+        var text = textarea.value;
+        if (window.isSecureContext && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showSuccess, function () {
+            if (tryExecCopy(text)) {
+              showSuccess();
+            } else {
+              showFallback();
+            }
+          });
+        } else if (tryExecCopy(text)) {
+          showSuccess();
+        } else {
+          showFallback();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
