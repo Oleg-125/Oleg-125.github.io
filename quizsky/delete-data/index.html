@@ -162,25 +162,31 @@
           Official guide: <a href="https://support.google.com/googleplay/answer/9130646" rel="noopener noreferrer">Google Play Help — Delete your Play Games data or Play Games profile</a>.
         </p>
         <p>
-          <strong>Important note:</strong> Deleting Play Games data removes QuizSky's Cloud Save and Play Games profile/leaderboard records from Google Play Games, which cannot be undone. According to Google, deleting Play Games profile data does <strong>not</strong> automatically delete Google Account Play History (manageable via <a href="https://myaccount.google.com/" rel="noopener noreferrer">Google Account controls</a>), local device storage, Android device backups, Play Billing records, or support correspondence with OIVapps.
+          <strong>Important note — per-game deletion vs. full profile deletion:</strong>
         </p>
+        <ul>
+          <li><strong>Deleting QuizSky-specific Play Games data:</strong> targets QuizSky's game data inside your Play Games profile and may remove or affect your QuizSky Saved Games (Cloud Save) and leaderboard entries depending on Google's service behavior, without guaranteeing removal of all related records across all Google systems.</li>
+          <li><strong>Deleting your entire Play Games profile:</strong> permanently deletes your Play Games profile and associated Play Games data across all games from your Google Account, makes your gamer name available to others, and may prevent access to services requiring an active Play Games profile.</li>
+          <li><strong>Remaining local copies:</strong> if a local copy of QuizSky remains on this or another Android device and you later sign in to Google Play Games or use Cloud Save again, remaining local progress or scores may subsequently be uploaded again.</li>
+          <li><strong>Separate Google &amp; OIVapps records:</strong> according to Google's <a href="https://support.google.com/googleplay/answer/9130646" rel="noopener noreferrer">Play Games deletion documentation</a>, deleting Play Games profile or game data does <strong>not</strong> automatically delete Google Account Play History (manageable via <a href="https://myaccount.google.com/" rel="noopener noreferrer">Google Account controls</a>), local device storage, Android device backups, Play Billing records, or support correspondence with OIVapps.</li>
+        </ul>
       </section>
 
       <section class="policy-section" id="android-backup" aria-labelledby="heading-backup">
         <h2 id="heading-backup">4. Manage Android backups &amp; device transfers</h2>
         <p>
-          Standard Android Auto Backup and device-to-device (D2D) transfers can include QuizSky's app database and preferences unless you turn off or remove device backups (note: QuizSky places its local fallback age declaration and installation identifier in Android's no-backup directory so they are excluded from cloud Auto Backup).
+          Standard Android Auto Backup and device-to-device (D2D) transfers can include QuizSky's app database and preferences unless you manage device backups (note: QuizSky places its local fallback age declaration and installation identifier in Android's <code>noBackupFilesDir</code> directory so they are excluded from standard cloud Auto Backup).
         </p>
         <ol class="step-list">
           <li>Open your Android device's <strong>Settings</strong> app.</li>
           <li>Tap <strong>Google</strong> &rarr; <strong>All services</strong> &rarr; <strong>Backup</strong> (under "Backup and restore").</li>
-          <li>Review your backup status, switch off automatic backup if desired, or manage stored device backups in your Google Account / Google Drive backup settings.</li>
+          <li>Review your backup status, turn off automatic device backup if desired, or review and manage stored device backups in your Google Account / Google One backup settings.</li>
         </ol>
         <p>
-          Official guide: <a href="https://support.google.com/android/answer/2819582" rel="noopener noreferrer">Android Help — Back up or restore data on your Android device</a>.
+          Official guides: <a href="https://support.google.com/android/answer/2819582" rel="noopener noreferrer">Android Help — Back up or restore data on your Android device</a> and <a href="https://support.google.com/googleone/answer/9149304" rel="noopener noreferrer">Google One Help — Back up your device (delete backups)</a>.
         </p>
         <p>
-          <strong>Distinction:</strong> Turning off future backups prevents new backups from being created, but does <strong>not</strong> by itself delete an older backup snapshot already stored in your Google Account. An existing backup can restore app data if you reinstall QuizSky or set up a new phone.
+          <strong>Important scope &amp; limitations:</strong> According to Google, turning off device backup on your Android device deletes the corresponding device backup data stored in your Google Account. Because Android backup covers your entire device rather than QuizSky alone, turning it off can erase backed-up data from <strong>other applications and device settings</strong> as well. Previously backed-up photos and videos remain saved in <strong>Google Photos</strong>, and backups created by <strong>other Android devices</strong> on your Google Account remain separate unless managed on those devices. In addition, disabling cloud backup does <strong>not</strong> necessarily prevent direct <strong>device-to-device (D2D)</strong> wired or wireless transfers during device setup, and any remaining backup (such as from another device) can restore app data upon reinstall or transfer.
         </p>
       </section>
 
@@ -195,7 +201,7 @@
           <li><strong>Google Account &amp; Ad Center:</strong> Manage ad personalization and account activity via <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google My Ad Center</a> and <a href="https://myaccount.google.com/" rel="noopener noreferrer">Google Account controls</a>.</li>
         </ul>
         <p>
-          <strong>Distinction:</strong> Changing ad consent, deleting your Advertising ID, or adjusting ad preferences stops or limits future personalization and identifier-based measurement; it does <strong>not</strong> automatically delete all historical data already processed by Google or advertising partners.
+          <strong>Distinction:</strong> Changing ad consent, adjusting ad preferences, or resetting/deleting your Advertising ID limits ad personalization and Advertising ID–based measurement, but does <strong>not</strong> necessarily stop all data collection — non-personalized ad delivery and <strong>technical and diagnostic processing</strong> by Google Mobile Ads and bundled Google SDKs may continue — and does <strong>not</strong> automatically delete historical data already processed by Google or advertising partners.
         </p>
       </section>
 
@@ -216,19 +222,19 @@
                 <td>Local progress, coins, lives, jokers, preferences, fallback age declaration</td>
                 <td>Your Android device (app-private storage)</td>
                 <td>Android Clear storage / Clear data or uninstall QuizSky</td>
-                <td>Removed locally on clear/uninstall; may be restored if an Android cloud backup exists.</td>
+                <td>Removed locally on clear/uninstall. Gameplay progress and preferences may be restored from an Android backup or D2D transfer if present; the local fallback age declaration is stored in <code>noBackupFilesDir</code> and is excluded from standard Android cloud Auto Backup.</td>
               </tr>
               <tr>
                 <td>Google Play Games profile, leaderboards &amp; Cloud Save (<code>Saved Games</code>)</td>
                 <td>Google Play Games / Google Drive app data (Google)</td>
-                <td>Delete QuizSky game data or Play Games profile via Play Games / Play Store</td>
-                <td>Removed from Play Games per Google's service mechanics; separate from Google Account Play History and local/OIVapps records.</td>
+                <td>Delete QuizSky game data or your entire Play Games profile via Play Games / Play Store (<a href="https://support.google.com/googleplay/answer/9130646" rel="noopener noreferrer">guide</a>)</td>
+                <td>Per-game deletion targets QuizSky's Play Games data and may remove or affect Saved Games and leaderboard entries without guaranteeing removal of all related Google records; full profile deletion removes your Play Games profile across all games. Remaining local copies may upload progress again if signed in later; separate from Play History and OIVapps records.</td>
               </tr>
               <tr>
                 <td>Android Auto Backup snapshots</td>
                 <td>Google Account / Android Backup</td>
-                <td>Android Backup settings &amp; Google Account backup management</td>
-                <td>Disabling future backup alone does not remove existing snapshots until deleted or expired by Google.</td>
+                <td>Android Backup settings &amp; Google Account backup management (<a href="https://support.google.com/googleone/answer/9149304" rel="noopener noreferrer">guide</a>)</td>
+                <td>According to Google, turning off device backup deletes that device's corresponding backup data (which also affects other apps and settings, while photos/videos in Google Photos and backups from other devices remain separate). Disabling cloud backup does not necessarily prevent direct device-to-device (D2D) transfers.</td>
               </tr>
               <tr>
                 <td>In-app purchase &amp; billing records</td>
@@ -240,7 +246,7 @@
                 <td>Advertising, UMP consent &amp; bundled Google SDK diagnostics/crash logs</td>
                 <td>Google AdMob / Google SDKs &amp; partners</td>
                 <td>In-app Privacy Choices, Android Advertising ID reset/delete, My Ad Center, Google privacy requests</td>
-                <td>Controlled by Google's retention policies; stopping future personalization does not erase all prior logs.</td>
+                <td>Controlled by Google's retention policies; changing ad preferences or deleting the Advertising ID limits personalization but does not necessarily stop all data collection (technical and diagnostic processing may continue) and does not erase all prior logs.</td>
               </tr>
               <tr>
                 <td>Support &amp; privacy correspondence</td>
