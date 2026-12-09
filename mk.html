@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OIVapps — Самостоен развивач на мобилни апликации</title>
-  <meta name="description" content="Официјална веб-страница на OIVapps — самостоен развивач на мобилни апликации, автор на визуелниот квиз QuizSky.">
-  <link rel="icon" type="image/png" href="assets/quizsky-icon.png">
+  <meta name="description" content="OIVapps — независен развивач на мобилни игри. QuizSky е визуелен квиз со офлајн архитектура, а Belot Club е онлајн игра со карти белот во развој.">
+  <link rel="icon" type="image/svg+xml" href="assets/oivapps-mark.svg">
   <link rel="canonical" href="https://oleg-125.github.io/mk.html">
   <link rel="alternate" hreflang="en" href="https://oleg-125.github.io/">
   <link rel="alternate" hreflang="bg" href="https://oleg-125.github.io/bg.html">
   <link rel="alternate" hreflang="mk" href="https://oleg-125.github.io/mk.html">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="portfolio-page">
   <a class="site-skip" href="#main-content">Кон главната содржина</a>
 
   <!-- Навигација на страницата -->
@@ -26,8 +26,9 @@
         <ul class="nav-links">
           <li><a href="#games" class="nav-link">Игри</a></li>
           <li><a href="#about" class="nav-link">За нас</a></li>
-          <li><a href="quizsky/privacy/mk.html" class="nav-link">Политика за приватност</a></li>
-          <li><a href="quizsky/delete-data/mk.html" class="nav-link">Бришење на податоци</a></li>
+          <li><a href="quizsky/privacy/mk.html" class="nav-link">QuizSky — Приватност</a></li>
+          <li><a href="quizsky/delete-data/mk.html" class="nav-link">QuizSky — Бришење на податоци</a></li>
+          <li><a href="belot/privacy/mk.html" class="nav-link">Belot Club — Политика за приватност</a></li>
           <li><a href="#contact" class="nav-link">Контакт</a></li>
         </ul>
       </nav>
@@ -51,7 +52,7 @@
       <div class="hero-tag">Самостоен развивач на мобилни апликации</div>
       <h1 class="hero-title">Создавање визуелни и привлечни мобилни искуства</h1>
       <p class="hero-subtitle">
-        OIVapps развива мобилни игри насочени кон играчите — со богато визуелно искуство, внимателно осмислена игра и сигурна архитектура за играње и без интернет.
+        OIVapps развива мобилни игри за различни начини на играње: визуелен квиз за самостојно офлајн играње и класична игра со карти наменета за онлајн играње со повеќе играчи.
       </p>
       <div class="hero-actions">
         <a href="#games" class="btn btn-primary">Откријте ги игрите</a>
@@ -62,19 +63,19 @@
     <!-- Истакнати игри -->
     <section id="games">
       <div class="section-header">
-        <h2 class="section-title">Мобилни апликации</h2>
-        <p class="section-desc">Истражете ги тековните наслови и претстојните изданија.</p>
+        <h2 class="section-title">Нашите игри</h2>
+        <p class="section-desc">Две различни искуства во играње, кои моментално се во развој.</p>
       </div>
 
       <!-- Картичка за QuizSky -->
-      <article class="featured-game-card">
+      <article class="featured-game-card" id="quizsky" aria-labelledby="quizsky-title">
         <div class="game-card-header">
           <div class="game-title-group">
             <div class="game-app-icon">
               <img src="assets/quizsky-icon.png" alt="Икона на апликацијата QuizSky" width="64" height="64">
             </div>
             <div>
-              <h3 class="game-name">QuizSky</h3>
+              <h3 class="game-name" id="quizsky-title">QuizSky</h3>
               <p class="game-tagline">Визуелната авантура за квизови и знаење</p>
             </div>
           </div>
@@ -126,11 +127,42 @@
         </div>
 
         <div class="game-actions">
-          <a href="quizsky/privacy/mk.html" class="btn btn-primary">Политика за приватност</a>
-          <a href="quizsky/delete-data/mk.html" class="btn btn-secondary">Бришење на податоци</a>
+          <a href="quizsky/privacy/mk.html" class="btn btn-primary">QuizSky — Приватност</a>
+          <a href="quizsky/delete-data/mk.html" class="btn btn-secondary">QuizSky — Бришење на податоци</a>
           <span style="font-size: 0.875rem; color: var(--text-muted);">
             <em>Напомена: QuizSky моментално е во внатрешна проверка и подготовка за затворено тестирање на Google Play. Јавната достапност ќе биде објавена при лансирањето.</em>
           </span>
+        </div>
+      </article>
+
+      <!-- Belot Club: informational pre-release card -->
+      <article class="featured-game-card" id="belot-club" aria-labelledby="belot-title">
+        <div class="game-card-header">
+          <div class="game-title-group">
+            <div class="game-app-icon card-suit-mark" aria-hidden="true"><span>♠</span><span>♥</span></div>
+            <div>
+              <h3 class="game-name" id="belot-title">Belot Club</h3>
+              <p class="game-tagline">Класичен белот · Онлајн игра со повеќе играчи</p>
+            </div>
+          </div>
+          <div><span class="status-badge in-development">Во развој · Внатрешно тестирање</span></div>
+        </div>
+        <div class="game-meta-list">
+          <div class="game-meta-item"><span class="game-meta-label">Идентификатор:</span><span class="game-meta-value">com.belot.platform</span></div>
+          <div class="game-meta-item"><span class="game-meta-label">Платформа:</span><span class="game-meta-value">Android</span></div>
+          <div class="game-meta-item"><span class="game-meta-label">Архитектура:</span><span class="game-meta-value">Онлајн игра со повеќе играчи</span></div>
+          <div class="game-meta-item"><span class="game-meta-label">Предвидени пазари:</span><span class="game-meta-value">Бугарија и Северна Македонија</span></div>
+        </div>
+        <p class="game-description"><strong>Belot Club</strong> е дигитална верзија на традиционалната игра со карти белот за Android, наменета за играње со повеќе учесници преку централен сервер за играта. Моментално е во внатрешен развој и не е јавно достапна.</p>
+        <div class="game-features-grid">
+          <div class="feature-pill"><div class="feature-pill-title">Онлајн игра со повеќе играчи</div><div class="feature-pill-desc">Наменета за играње на заеднички маси; потребни се интернет-врска и пристап до серверот.</div></div>
+          <div class="feature-pill"><div class="feature-pill-title">Серверско управување</div><div class="feature-pill-desc">Серверот е наменет да управува со состојбата на играта, дејствата и резултатите.</div></div>
+          <div class="feature-pill"><div class="feature-pill-title">Трајни гостински сметки</div><div class="feature-pill-desc">Наменети за зачувување на идентитетот и напредокот во играта на серверот.</div></div>
+          <div class="feature-pill"><div class="feature-pill-title">Статус на развојот</div><div class="feature-pill-desc">Само внатрешен развој и тестирање. Нема активна јавна услуга за играта.</div></div>
+        </div>
+        <div class="game-actions">
+          <a href="belot/privacy/mk.html" class="btn btn-primary">Belot Club — Политика за приватност</a>
+          <p class="development-note">Само информации. Не се нудат јавно тестирање, регистрација, преземање или пристап до играта.</p>
         </div>
       </article>
     </section>
@@ -146,19 +178,19 @@
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Дизајн за играчите</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            Мобилните игри треба да го почитуваат времето на играчите и ресурсите на уредот. QuizSky нуди доброволна, ненаметлива монетизација и целосно офлајн играње.
+            Секоја игра има различен фокус: QuizSky за самостојни визуелни предизвици, а Belot Club за онлајн играње карти.
           </p>
         </div>
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Инженерска прецизност</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            Изградено според современи Flutter стандарди со доследна трансакциска состојба, сеопфатни тестови и доверливо локално складирање на податоците.
+            QuizSky користи Flutter и локално SQLite складирање за офлајн играње. Belot Club е наменета за онлајн играње со повеќе играчи, со серверско управување, централна база на податоци и мрежни врски.
           </p>
         </div>
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Транспарентна приватност</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            Без база на сметки со која управува развивачот, со јасни упатства за контрола и бришење податоци и усогласеност со GDPR и применливите закони за приватност.
+            Секоја игра има своја политика за приватност. Офлајн архитектурата на QuizSky не бара база на сметки со која управува развивачот; онлајн архитектурата на Belot Club користи гостински сметки и податоци за играта на серверот. Погледнете ја политиката на соодветната игра.
           </p>
         </div>
       </div>
@@ -169,7 +201,7 @@
       <div class="contact-card">
         <h2 style="font-size: 1.6rem; color: var(--text-primary); margin-bottom: 0.5rem;">Поддршка и прашања</h2>
         <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
-          Без разлика дали сте тестер, играч или партнер, можете да контактирате со OIVapps за прашања, повратни информации и барања за приватност или бришење на податоци.
+          За прашања за игрите, поддршка и барања за приватност, контактирајте со OIVapps. Наведете за која игра се однесува вашето барање.
         </p>
         <div class="contact-email-box">
           <span>✉</span>
@@ -190,7 +222,8 @@
       <ul class="footer-links">
         <li><a href="mk.html">Почетна</a></li>
         <li><a href="quizsky/privacy/mk.html">QuizSky — Политика за приватност</a></li>
-        <li><a href="quizsky/delete-data/mk.html">Бришење на податоци</a></li>
+        <li><a href="quizsky/delete-data/mk.html">QuizSky — Бришење на податоци</a></li>
+        <li><a href="belot/privacy/mk.html">Belot Club — Политика за приватност</a></li>
         <li><a href="/app-ads.txt">app-ads.txt</a></li>
         <li><a href="mailto:oivtrlpm@gmail.com">Контакт за поддршка</a></li>
       </ul>

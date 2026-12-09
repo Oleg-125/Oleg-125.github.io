@@ -927,3 +927,54 @@ code {
     justify-content: center;
   }
 }
+
+/* Portfolio and Belot privacy integration — scoped to new page classes.
+   Existing QuizSky legal pages retain their original presentation. */
+.portfolio-page, .belot-policy-page { color-scheme: dark; }
+.portfolio-page .site-header, .belot-policy-page .site-header { position: static; }
+.portfolio-page .nav-link, .belot-policy-page .nav-link,
+.portfolio-page .footer-links a, .belot-policy-page .footer-links a {
+  display: inline-flex; align-items: center; min-height: 44px;
+}
+.portfolio-page .brand-logo, .belot-policy-page .brand-logo { min-height: 44px; }
+.portfolio-page .nav-links, .belot-policy-page .nav-links { gap: .25rem 1rem; }
+.portfolio-page .game-title-group > div:last-child { min-width: 0; }
+.portfolio-page .game-meta-item { min-width: 0; flex-wrap: wrap; }
+.portfolio-page .game-meta-value { min-width: 0; }
+.portfolio-page .contact-email-box { max-width: 100%; overflow-wrap: anywhere; }
+.portfolio-page .contact-email-box a { min-width: 0; }
+.portfolio-page .card-suit-mark { gap: .05em; font-size: 1.65rem; color: var(--text-primary); }
+.portfolio-page .card-suit-mark span:last-child { color: #fb7185; }
+.portfolio-page .development-note { color: var(--text-muted); font-size: .875rem; flex-basis: 100%; }
+.portfolio-page .btn-primary { background: linear-gradient(135deg,#7dd3fc,#38bdf8); color:#071725; }
+.portfolio-page .btn-primary:hover { background:#7dd3fc; color:#071725; }
+.belot-policy-page .policy-section a { text-decoration: underline; text-underline-offset: .15em; }
+.belot-policy-page .policy-section h2 { display: block; }
+.belot-policy-page .policy-section { scroll-margin-top: 1rem; }
+.belot-policy-page .policy-toc-item a { text-decoration: underline; min-height: 44px; align-items: center; }
+.belot-policy-page .policy-toc-list { counter-reset: belot-toc; }
+.belot-policy-page .policy-toc-item { counter-increment: belot-toc; }
+.belot-policy-page .policy-toc-item a::before { content: counter(belot-toc) "."; color: var(--accent-cyan); flex-shrink: 0; }
+@media (max-width: 480px) {
+  .portfolio-page .hero-title { font-size: clamp(1.7rem, 8vw, 2.2rem); }
+  .portfolio-page .hero-tag { max-width: 100%; overflow-wrap: anywhere; }
+  .portfolio-page .featured-game-card, .portfolio-page .contact-card,
+  .belot-policy-page .policy-container, .belot-policy-page .policy-toc { padding: 1rem; }
+  .portfolio-page .contact-email-box { padding: .65rem; font-size: .9rem; }
+  .belot-policy-page .policy-meta { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.portfolio-page), html:has(.belot-policy-page) { scroll-behavior: auto; }
+  .portfolio-page *, .belot-policy-page * { transition: none !important; }
+}
+@media (forced-colors: active) {
+  .portfolio-page .hero-title { background: none; -webkit-text-fill-color: currentColor; }
+}
+@media print {
+  .belot-policy-page, .belot-policy-page .policy-container { background: white; color: black; border: 0; box-shadow: none; }
+  .belot-policy-page .policy-section p, .belot-policy-page .policy-section h2,
+  .belot-policy-page .policy-title, .belot-policy-page .policy-meta { color: black; }
+  .belot-policy-page .policy-section a { color: black; }
+  .belot-policy-page .site-header, .belot-policy-page .site-language, .belot-policy-page .site-footer,
+  .belot-policy-page .site-skip, .belot-policy-page .policy-toc, .belot-policy-page .policy-breadcrumbs { display: none; }
+}
