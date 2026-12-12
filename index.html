@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OIVapps — Independent Mobile Application Developer</title>
-  <meta name="description" content="Official website of OIVapps, independent mobile application developer creating engaging, visual casual trivia games including QuizSky.">
-  <link rel="icon" type="image/png" href="assets/quizsky-icon.png">
+  <meta name="description" content="OIVapps — independent mobile game developer. Explore QuizSky, an offline-first visual trivia game, and Belot Club, an online multiplayer card game in development.">
+  <link rel="icon" type="image/svg+xml" href="assets/oivapps-mark.svg">
   <link rel="canonical" href="https://oleg-125.github.io/">
   <link rel="alternate" hreflang="en" href="https://oleg-125.github.io/">
   <link rel="alternate" hreflang="bg" href="https://oleg-125.github.io/bg.html">
   <link rel="alternate" hreflang="mk" href="https://oleg-125.github.io/mk.html">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="portfolio-page">
   <a class="site-skip" href="#main-content">Skip to main content</a>
 
   <!-- Site Navigation Header -->
@@ -26,8 +26,9 @@
         <ul class="nav-links">
           <li><a href="#games" class="nav-link">Games</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="quizsky/privacy/" class="nav-link">Privacy Policy</a></li>
-          <li><a href="quizsky/delete-data/" class="nav-link">Data Deletion</a></li>
+          <li><a href="quizsky/privacy/" class="nav-link">QuizSky Privacy Policy</a></li>
+          <li><a href="quizsky/delete-data/" class="nav-link">QuizSky Data Deletion</a></li>
+          <li><a href="belot/privacy/" class="nav-link">Belot Club Privacy Policy</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -51,7 +52,7 @@
       <div class="hero-tag">Independent Mobile Developer</div>
       <h1 class="hero-title">Crafting Engaging &amp; Visual Mobile Experiences</h1>
       <p class="hero-subtitle">
-        OIVapps develops focused, player-centric mobile games combining visual richness, thoughtful game loops, and robust offline-first architecture.
+        OIVapps develops mobile games for different ways to play: visual trivia designed for offline single-player play, and a classic card game designed for online multiplayer.
       </p>
       <div class="hero-actions">
         <a href="#games" class="btn btn-primary">Discover Our Games</a>
@@ -62,19 +63,19 @@
     <!-- Featured Games Section -->
     <section id="games">
       <div class="section-header">
-        <h2 class="section-title">Featured Mobile Applications</h2>
-        <p class="section-desc">Explore current titles and upcoming releases.</p>
+        <h2 class="section-title">Our Games</h2>
+        <p class="section-desc">Two distinct game experiences, both currently in development.</p>
       </div>
 
       <!-- QuizSky Showcase Card -->
-      <article class="featured-game-card">
+      <article class="featured-game-card" id="quizsky" aria-labelledby="quizsky-title">
         <div class="game-card-header">
           <div class="game-title-group">
             <div class="game-app-icon">
               <img src="assets/quizsky-icon.png" alt="QuizSky application icon" width="64" height="64">
             </div>
             <div>
-              <h3 class="game-name">QuizSky</h3>
+              <h3 class="game-name" id="quizsky-title">QuizSky</h3>
               <p class="game-tagline">The Visual Trivia &amp; Knowledge Adventure</p>
             </div>
           </div>
@@ -127,10 +128,41 @@
 
         <div class="game-actions">
           <a href="quizsky/privacy/" class="btn btn-primary">QuizSky Privacy Policy</a>
-          <a href="quizsky/delete-data/" class="btn btn-secondary">Data Deletion</a>
+          <a href="quizsky/delete-data/" class="btn btn-secondary">QuizSky Data Deletion</a>
           <span style="font-size: 0.875rem; color: var(--text-muted);">
             <em>Notice: QuizSky is currently in internal QA and preparation for Google Play closed testing. Public store availability will be announced upon launch.</em>
           </span>
+        </div>
+      </article>
+
+      <!-- Belot Club: informational pre-release card -->
+      <article class="featured-game-card" id="belot-club" aria-labelledby="belot-title">
+        <div class="game-card-header">
+          <div class="game-title-group">
+            <div class="game-app-icon card-suit-mark" aria-hidden="true"><span>♠</span><span>♥</span></div>
+            <div>
+              <h3 class="game-name" id="belot-title">Belot Club</h3>
+              <p class="game-tagline">Classic Belot · Online multiplayer</p>
+            </div>
+          </div>
+          <div><span class="status-badge in-development">In development · Internal testing</span></div>
+        </div>
+        <div class="game-meta-list">
+          <div class="game-meta-item"><span class="game-meta-label">Application ID:</span><span class="game-meta-value">com.belot.platform</span></div>
+          <div class="game-meta-item"><span class="game-meta-label">Platform:</span><span class="game-meta-value">Android</span></div>
+          <div class="game-meta-item"><span class="game-meta-label">Architecture:</span><span class="game-meta-value">Online multiplayer</span></div>
+          <div class="game-meta-item"><span class="game-meta-label">Planned markets:</span><span class="game-meta-value">Bulgaria &amp; North Macedonia</span></div>
+        </div>
+        <p class="game-description"><strong>Belot Club</strong> is a digital version of the traditional Belot card game for Android, designed for multiplayer matches with a central game server. It is currently in internal development and is not publicly available.</p>
+        <div class="game-features-grid">
+          <div class="feature-pill"><div class="feature-pill-title">Online multiplayer</div><div class="feature-pill-desc">Designed for connected play at shared card tables; internet and server access are required.</div></div>
+          <div class="feature-pill"><div class="feature-pill-title">Server-authoritative play</div><div class="feature-pill-desc">The server is designed to manage game state, player actions and results.</div></div>
+          <div class="feature-pill"><div class="feature-pill-title">Persistent guest accounts</div><div class="feature-pill-desc">Designed to maintain account identity and game progress on the server.</div></div>
+          <div class="feature-pill"><div class="feature-pill-title">Development status</div><div class="feature-pill-desc">Internal development and testing only. No public game service is operating.</div></div>
+        </div>
+        <div class="game-actions">
+          <a href="belot/privacy/" class="btn btn-primary">Belot Club Privacy Policy</a>
+          <p class="development-note">Information only. No public testing, registration, download or play access is offered.</p>
         </div>
       </article>
     </section>
@@ -146,19 +178,19 @@
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Player-Friendly Design</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            Mobile games should respect players' time and device resources. QuizSky features optional, non-intrusive monetization and a fully playable offline single-player experience.
+            Our games are designed around their own play styles: QuizSky for visual single-player challenges and Belot Club for connected card play.
           </p>
         </div>
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Engineering Rigor</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            Built with modern cross-platform Flutter standards, deterministic transactional state, comprehensive test coverage, and strict local-first data architecture.
+            QuizSky uses Flutter and local SQLite persistence for offline-first play. Belot Club is designed around server-authoritative online multiplayer, with a central database and network connections.
           </p>
         </div>
         <div class="card">
           <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 1.15rem;">Transparent Privacy</h3>
           <p style="color: var(--text-secondary); font-size: 0.925rem;">
-            No developer-operated account database, clear self-service data controls, and transparent privacy disclosures covering European GDPR, UK privacy rules, and applicable US state frameworks.
+            Each game has its own privacy policy. QuizSky's offline-first model does not require a developer-operated account database; Belot Club's online design uses server-side guest accounts and game data. See the relevant game's policy for details.
           </p>
         </div>
       </div>
@@ -169,7 +201,7 @@
       <div class="contact-card">
         <h2 style="font-size: 1.6rem; color: var(--text-primary); margin-bottom: 0.5rem;">Support &amp; Developer Inquiries</h2>
         <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
-          Whether you are an internal tester, player, or business partner, OIVapps is available to assist with inquiries, feedback, and privacy or data deletion requests.
+          For game-related inquiries, support and privacy requests, contact OIVapps. Please identify the game your request concerns.
         </p>
         <div class="contact-email-box">
           <span>✉</span>
@@ -190,7 +222,8 @@
       <ul class="footer-links">
         <li><a href="/">Home</a></li>
         <li><a href="quizsky/privacy/">QuizSky Privacy Policy</a></li>
-        <li><a href="quizsky/delete-data/">Data Deletion</a></li>
+        <li><a href="quizsky/delete-data/">QuizSky Data Deletion</a></li>
+        <li><a href="belot/privacy/">Belot Club Privacy Policy</a></li>
         <li><a href="/app-ads.txt">app-ads.txt</a></li>
         <li><a href="mailto:oivtrlpm@gmail.com">Contact Support</a></li>
       </ul>
